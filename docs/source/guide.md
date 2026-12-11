@@ -9,8 +9,8 @@ Textual widget; it is imported as:
 from textual_canvas import Canvas
 ```
 
-and then can be [mounted][textual.screen.Screen.mount] or
-[composed][textual.screen.Screen.compose] like any other widget.
+and then can be [mounted](https://textual.textualize.io/guide/app/#mounting) or
+[composed][textual.app.App.compose] like any other widget.
 
 ### Sizing
 
@@ -208,7 +208,7 @@ circle on the canvas. For example:
 
 ### Clearing a single pixel
 
-Use [`clear_pixel`][textual_canvas.Canvas.clear_pixel] to set a pixel's
+Use [`clear_pixel`][textual_canvas.canvas.Canvas.clear_pixel] to set a pixel's
 colour to the canvas' colour. For example:
 
 === "Clearing a single pixel"
@@ -224,7 +224,7 @@ colour to the canvas' colour. For example:
 
 ### Clearing multiple pixels
 
-Use [`clear_pixels`][textual_canvas.Canvas.clear_pixels] to set the colour
+Use [`clear_pixels`][textual_canvas.canvas.Canvas.clear_pixels] to set the colour
 of multiple pixels to the canvas' colour. For example:
 
 === "Clearing multiple pixels"
