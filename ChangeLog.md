@@ -1,8 +1,8 @@
 # textual-canvas ChangeLog
 
-## Unreleased
+## v1.2.0
 
-**Released: WiP**
+**Released: 2026-12-11**
 
 - Dropped Python 3.9 as a supported Python version.
   ([#35](https://github.com/davep/textual-canvas/pull/35))
