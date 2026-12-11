@@ -6,6 +6,8 @@
 
 - Dropped Python 3.9 as a supported Python version.
   ([#35](https://github.com/davep/textual-canvas/pull/35))
+- Dropped Python 3.10 as a supported Python version.
+  ([#40](https://github.com/davep/textual-canvas/pull/40))
 
 ## v1.1.0
 
