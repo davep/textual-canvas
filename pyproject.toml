@@ -7,7 +7,6 @@ authors = [
 ]
 dependencies = [
     "textual>=1.0.0",
-    "typing-extensions>=4.13.2",
 ]
 readme = "README.md"
 requires-python = ">= 3.11"
