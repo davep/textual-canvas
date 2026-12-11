@@ -7,10 +7,9 @@ authors = [
 ]
 dependencies = [
     "textual>=1.0.0",
-    "typing-extensions>=4.13.2",
 ]
 readme = "README.md"
-requires-python = ">= 3.10"
+requires-python = ">= 3.11"
 license = "MIT"
 keywords = [
     "terminal",
@@ -23,11 +22,11 @@ classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Topic :: Terminals",
     "Topic :: Software Development :: Libraries",
     "Typing :: Typed",
